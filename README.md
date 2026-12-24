@@ -26,6 +26,7 @@ Las actualizaciones se instalan desde el propio programa con el botón **Actuali
 - **Vacaciones por ley**, permisos, incapacidades y días festivos.
 - **Tarjeta de asistencia para firmar** con el nombre de tu negocio.
 - **Vaciar el reloj** cuando se llena, sin perder nada en el programa.
+- **Bajas:** borra del reloj al empleado y sus huellas, y consulta su historial cuando quieras (búsqueda por nombre).
 - Contraseña, historial de cambios, respaldos diarios, modo oscuro y modo pantalla para una tele.
 - Funciona sin internet (solo necesita la red local con el reloj).
 
@@ -41,6 +42,8 @@ Las actualizaciones se instalan desde el propio programa con el botón **Actuali
 | **Horarios.** ![Horarios](capturas/horarios.png) | **Historial de cambios.** ![Historial](capturas/historial.png) |
 | **Tarjeta para firmar.** ![Tarjeta](capturas/tarjeta.png) | **Modo pantalla** para una tele junto al reloj. ![Pantalla](capturas/pantalla.png) |
 | **Modo oscuro.** ![Modo oscuro](capturas/oscuro.png) | **Licencia.** ![Licencia](capturas/licencia.png) |
+| **Dados de baja.** Encuéntralos por nombre y consulta su historial. ![Dados de baja](capturas/bajas.png) | **Ficha de un dado de baja**, en su último mes trabajado. ![Ficha de baja](capturas/ficha_baja.png) |
+| **Todas sus checadas**, desde la primera hasta su baja. ![Checadas de un dado de baja](capturas/checadas_baja.png) | |
 
 *Las capturas usan datos de ejemplo.*
 
